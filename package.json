@@ -9,9 +9,14 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "formidable": "^3.5.4",
+    "googleapis": "^181.0.0",
     "next": "16.3.6",
+    "papaparse": "^5.7.0",
     "react": "19.2.8",
-    "react-dom": "19.2.8"
+    "react-dom": "19.2.8",
+    "string-similarity-js": "^2.1.4",
+    "xlsx": "^0.18.5"
   },
   "devDependencies": {
     "eslint": "^9",
